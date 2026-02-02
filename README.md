@@ -1,4 +1,5 @@
 //1
+
 async function getUsers(userIds) {
   const requests = userIds.map(id =>
     fetch(`/users/${id}`).then(res => res.json())
@@ -9,6 +10,7 @@ async function getUsers(userIds) {
 
 
 //2
+
 function buildTree(comments) {
   const map = {};
   const result = [];
@@ -29,6 +31,7 @@ function buildTree(comments) {
 }
 
 //3
+
 const statusCount = orders.reduce((acc, order) => {
   acc[order.status] = (acc[order.status] || 0) + 1;
   return acc;
@@ -36,6 +39,7 @@ const statusCount = orders.reduce((acc, order) => {
 
 
 //4
+
 function App() {
   const [darkMode, setDarkMode] = useState(false);
   const darkModeRef = useRef(darkMode);
@@ -63,6 +67,7 @@ function App() {
 }
 
 //5
+
 function UserProfile({ userId }) {
   const [user, setUser] = useState(null);
 
@@ -80,6 +85,7 @@ function UserProfile({ userId }) {
 
 
 //6
+
 function useDebounce(value, delay) {
   const [debouncedValue, setDebouncedValue] = useState(value);
 
@@ -96,6 +102,7 @@ function useDebounce(value, delay) {
 
 
 //7
+
 useEffect(() => {
   let ignore = false;
 
@@ -114,6 +121,7 @@ useEffect(() => {
 
 
 //8 
+
 const [todos, setTodos] = useState([
   { id: 1, text: "Walk dog" },
   { id: 2, text: "Buy milk" }
@@ -129,6 +137,7 @@ const [todos, setTodos] = useState([
 
 
 //9
+
 function App() {
   const [count, setCount] = useState(0);
 
@@ -146,6 +155,7 @@ function App() {
 
 
 //10
+
 async function getPostWithAuthor(postId) {
   const postRes = await fetch(`/posts/${postId}`);
   const post = await postRes.json();
